@@ -24,7 +24,7 @@
 | created_at  | datetime  | not null                  |   |   |
 | updated_at  | datetime  | not null                  |   |   |
 
-#Event RSVPs
+# Event RSVPs
 | col name | data type | other                 |
 |----------|-----------|-----------------------|
 | id       | integer   | not null, primary key |
