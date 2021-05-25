@@ -1,4 +1,4 @@
-### Welcome to the **FermentSite** wiki!
+### Welcome to the *FermentSite* wiki!
 ---
 *Ferment Site is an eventbrite clone that focuses on events for brewers, beer fans, and the beer community*
 ___
