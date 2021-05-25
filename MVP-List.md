@@ -1,6 +1,6 @@
-1. ***Hosting on Heroku*** (1 Day)
+1. **Hosting on Heroku** (1 Day)
 
-2. ***User Authentication*** (2 Days)
+2. **User Authentication** (2 Days)
 
 Users can sign up, sign in and sign out
 Users can sign in as a demo user
@@ -9,25 +9,25 @@ Saving an event to bookmark
 Creating an event
 Registering for an event
 
-3. ***Production README*** (0.5 Day)
+3. **Production README** (0.5 Day)
 
-4. ***Home feed***? (1 day)
+4. **Home feed**? (1 day)
 
 All users can browse the events index page
 Logged-in users can view location/category preference
 
-5. ***Events Creation*** (2 Days)
+5. **Events Creation** (2 Days)
 
 Logged-in users can create/edit/delete events they organized
 Logged-in users can view their events index page
 
-6. ***Events Response*** (2 Days)
+6. **Events Response** (2 Days)
 
 All users can browse the event show page
 Logged in users can RSVP to the event on the event show page
 Logged in users view/cancel their registration on the registrations index page
 
-7. ***Sorting*** (2 Days)
+7. **Sorting** (2 Days)
 
 All users can view events by category
 All users can view events by location
