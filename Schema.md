@@ -11,9 +11,8 @@
 | `updated_at`      | datetime  | not null                  |   |   |
 
 # Events
-|      col name        |   data type        |   other                         |   |   |
+|      col name        |   data type        |   other |   |   |
 |-------------|-----------|---------------------------|---|---|
-|    |  |                     |   |   |
 | `id`          | integer   | not null, primary key     |   |   |
 | `author_id`   | integer   | not null, indexed, unique |   |   |
 | `title`       | string    | not null, indexed, unique |   |   |
