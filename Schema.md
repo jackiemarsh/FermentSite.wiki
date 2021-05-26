@@ -18,7 +18,7 @@
 | `title`       | string    | not null, indexed, unique |
 | `description` | string    | not null                  |
 | `location`    | string    | not null                  |
-| `start_time`  | datetime  | not null                  |
+| `start_date`  | datetime  | not null                  |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
