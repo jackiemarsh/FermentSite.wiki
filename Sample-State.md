@@ -1,125 +1,125 @@
 {
 
-entities: {
+    entities: {
 
-events: {
+        events: {
 
-1: {
+            1: {
 
-id: 1,
+                id: 1,
 
-title: "20th Annual Beer Fest on the Bay",
+                title: "20th Annual Beer Fest on the Bay",
 
-description: "Are you a beer lover who wants to taste as many beers as possible or are you an aficionado seeking out the rarest brews? With over 50 craft brewers represented, we have something for everyone",
+                description: "Are you a beer lover who wants to taste as many beers as possible or are you an aficionado seeking out the rarest brews? With over 50 craft brewers represented, we have something for everyone",
 
-location: "San Francisco",
+                location: "San Francisco",
 
-startDate: 2021/07/15,
+                startDate: 2021 / 07 / 15,
 
-ownerId: 1,
+                ownerId: 1,
+    
+    },
 
-},
+            2: {
 
-2: {
+                id: 2,
 
-id: 2,
+                title: "Homebrew Competition",
 
-title: "Homebrew Competition",
+                description: "Put your homebrew to the test!",
 
-description: "Put your homebrew to the test!",
+                location: "San Francisco",
 
-location: "San Francisco",
+                startDate: 2021 / 06 / 23,
 
-startDate: 2021/06/23,
+                ownerId: 2
 
-ownerId: 2
+            },
 
-},
+            3: {
 
-3: {
+                id: 3,
 
-id: 3,
+                title: "Barleywine Fest",
 
-title: "Barleywine Fest",
+                description: "Sample the largest selection of this unique and niche style, and cast your vote on which one is your favorite",
 
-description: "Sample the largest selection of this unique and niche style, and cast your vote on which one is your favorite",
+                location: "San Francisco",
 
-location: "San Francisco",
+                tartDate: 2021 / 08 / 03,
 
-startDate: 2021 / 08 / 03,
+                ownerId: 3
 
-ownerId: 3
+            }
 
-}
+        },
 
-},
+        users: {
 
-users: {
+            1: {
 
-1: {
+                id: 1,
 
-id: 1,
+                username: "ilovefedoras",
 
-username: "ilovefedoras",
+                email: "garrettoliver@gmail.com",
 
-email: "garrettoliver@gmail.com",
+                authoredEvents: [1],
 
-authoredEvents: [1],
+                eventRsvps: [2, 3],
+    
+    },
 
-eventRsvps: [2, 3],
+            2: {
 
-},
+                id: 2,
 
-2: {
+                username: "thegdfther",
 
-id: 2,
+                email: "michael.jackson@yahoo.com",
 
-username: "thegdfther",
+                authoredEvents: [2,
 
-email: "michael.jackson@yahoo.com",
+                eventRsvps: [1]
+    
+    },
 
-authoredEvents: [2,
+            3: {
 
-eventRsvps: [1]
+                id: 3,
 
-},
+                username: "callmefritz",
 
-3: {
+                email: "fritz@maytag.com",
 
-id: 3,
+                authoredEvents: [3],
 
-username: "callmefritz",
+                eventRsvps: [1]
 
-email: "fritz@maytag.com",
+            }
 
-authoredEvents: [3],
+        }
 
-eventRsvps: [1]
+    },
 
-}
+    ui: {
 
-}
+        loading: true
 
-},
+    },
 
-ui: {
+    errors: {
 
-loading: true
+        createEvent: ["Cannot leave date blank"], ["Cannot leave description blank"],
 
-},
+            login: ["Incorrect username/password"],
+    
+    },
 
-errors: {
+    session: {
 
-createEvent: ["Cannot leave date blank"], ["Cannot leave description blank"],
+        currentUserId: 1
 
-login: ["Incorrect username/password"],
-
-},
-
-session: {
-
-currentUserId: 1
-
-}
+    }
 
 }
