@@ -19,7 +19,6 @@
 | `description` | string    | not null                  |
 | `location`    | string    | not null                  |
 | `start_time`  | datetime  | not null                  |
-| `end_time`    | datetime  | not null                  |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
