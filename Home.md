@@ -4,6 +4,6 @@
 ___
 - [MVP List](https://github.com/jackiemarsh/FermentSite/wiki/MVP-List)
 - [Schema](https://github.com/jackiemarsh/FermentSite/wiki/Schema)
-- Sample State
+- [Sample State](https://github.com/jackiemarsh/FermentSite/wiki/Sample-State)
 - Frontend Routes
 - Backend Routes
