@@ -16,7 +16,7 @@
 
                 startDate: 2021 / 07 / 15,
 
-                ownerId: 1,
+                authorId: 1,
     
     },
 
@@ -32,7 +32,7 @@
 
                 startDate: 2021 / 06 / 23,
 
-                ownerId: 2
+                authorId: 2
 
             },
 
@@ -46,9 +46,9 @@
 
                 location: "San Francisco",
 
-                tartDate: 2021 / 08 / 03,
+                startDate: 2021 / 08 / 03,
 
-                ownerId: 3
+                authorId: 3
 
             }
 
