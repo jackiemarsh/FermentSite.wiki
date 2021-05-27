@@ -1,4 +1,4 @@
-# Users
+# `users`
 
 | col name        | data type | other                     | 
 |-----------------|-----------|---------------------------|
@@ -10,7 +10,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-# Events
+# `events`
 |      col name        |   data type        |   other |
 |-------------|-----------|---------------------------|
 | `id`          | integer   | not null, primary key     |
@@ -22,7 +22,7 @@
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
-# Event RSVPs
+# `event_rsvps`
 | col name | data type | other                 |
 |----------|-----------|-----------------------|
 | `id`       | integer   | not null, primary key |
