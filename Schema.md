@@ -25,7 +25,7 @@
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
--   `author_id` references `users`, foreign key
+-   `author_id` references `users`, `foreign_key`
 -   index on `author_id, unique: true`
 
 # `event_rsvps`
