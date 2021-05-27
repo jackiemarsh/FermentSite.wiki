@@ -10,22 +10,31 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
+-   index on `username, unique: true`
+-   index on `email, unique: true`
+
 # `events`
 |      col name        |   data type        |   other |
 |-------------|-----------|---------------------------|
 | `id`          | integer   | not null, primary key     |
-| `author_id`   | integer   | not null, indexed, unique |
-| `title`       | string    | not null, indexed, unique |
+| `author_id`   | integer   | not null, indexed, unique, foreign key |
+| `title`       | string    | not null|
 | `description` | string    | not null                  |
 | `location`    | string    | not null                  |
 | `start_date`  | datetime  | not null                  |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
+-   `author_id` references `users`, foreign key
+-   index on `author_id, unique: true`
+
 # `event_rsvps`
 | col name | data type | other                 |
 |----------|-----------|-----------------------|
 | `id`       | integer   | not null, primary key |
-| `event_id` | integer   | not null              |
-| `user_id`  | integer   | not null              |
+| `event_id` | integer   | not null, indexed, unique              |
+| `user_id`  | integer   | not null, indexed, unique              |
 
+-   `user_id` references `users`
+-   `event_id` references `events`
+-   index on `[:user_id, :event_id], unique: true`
