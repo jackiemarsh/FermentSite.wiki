@@ -6,22 +6,22 @@ Components tree:
         -   (Main Component)
         -   `Footer`
 
-Routes: will render between `NavBar` and `Footer` (in `App`).
+Routes: will render components between `NavBar` and `Footer` (in `App`).
 
 -   `/`
     -   `Splash`
+-   `/signup`
+    -   `SessionForm`
 -   `/login`
     -   `LoginForm`
--   `/signup`
-    -   `SignUpForm`
+-  `/home`
+    -   `EventIndex`
+        -   `EventIndexItem`
 -   `/users/:userId`
-    -   `Profile Component`
+    -   `UserProfile`
     -   `EventIndex`
         -   `EventIndexItem`
--   `/users/:userId/bookmarks/events`
-    -   `EventIndex`
-        -   `EventIndexItem`
--   `/create`
+-   `/events/new`
     -   `CreateEventForm`
 -   `/events/:eventId`
     -   `EventShow`
